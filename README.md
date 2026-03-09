@@ -1,16 +1,17 @@
-## Hi there 👋
+# Xintao Tian
 
-<!--
-**v-t-x/v-t-x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at UC Davis.
 
-Here are some ideas to get you started:
+## Interests
+- Embedded systems
+- Programming
+- Circuit design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Breeze Buddy – Arduino temperature-controlled wearable cooling system
+- Iron Man Mask – Interactive servo + RGB LED system
+- Jelly Bean Digital Scale – Analog signal conditioning and MATLAB data acquisition
+
+## Technical Skills
+**Languages:** C, C++, Python, Java, MATLAB  
+**Hardware:** Arduino, microcontrollers, sensors, circuit design, soldering  
